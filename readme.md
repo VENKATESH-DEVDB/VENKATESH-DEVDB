@@ -1,7 +1,7 @@
 👋 Hey, I'm Venkatesh
-🎓 Engineering Student — KGiSL Institute of Technology (Anna University curriculum)
-📍 Coimbatore, Tamil Nadu
-🎯 Currently heading toward: **Machine Learning Engineering** (keeping Data Science as a live option)
+ Engineering Student — KGiSL Institute of Technology (Anna University curriculum)
+ Coimbatore, Tamil Nadu
+ Currently heading toward: **Machine Learning Engineering** (keeping Data Science as a live option)
 
 ## 💻 About Me
 
