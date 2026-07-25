@@ -1,9 +1,6 @@
 👋 Hey, I'm Venkatesh
-
 🎓 Engineering Student — KGiSL Institute of Technology (Anna University curriculum)
-
 📍 Coimbatore, Tamil Nadu
-
 🎯 Currently heading toward: **Machine Learning Engineering** (keeping Data Science as a live option)
 
 ## 💻 About Me
@@ -39,9 +36,8 @@
 
 ## 📫 Connect
 
-- LinkedIn: _add your link_
-- Kaggle: (https://www.kaggle.com/venkatesh0210)
-- Medium: _add your link_
+- LinkedIn: https://www.linkedin.com/in/venkatesh-s-a6a296420?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- Kaggle: https://www.kaggle.com/venkatesh0210
+- Medium: https://medium.com/@venkateshsampath0210
 
 ---
-⭐️ Learning in public — feedback and collaboration always welcome.
